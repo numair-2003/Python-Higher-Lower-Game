@@ -18,7 +18,7 @@ This project implements a fully playable Higher or Lower game in pure Python (no
 | Resource                  | Link                                                                 | Description                                      |
 |---------------------------|----------------------------------------------------------------------|--------------------------------------------------|
 | **GitHub Repository**     | https://github.com/numair-2003/Python-Higher-Lower-Game              | Full source code, README, and project files      |
-| **Replit**                | https://replit.com/@numair1919/Python-Higher-Lower-Game              | Run the Higher or Lower Game instantly in the browser |
+| **Live Web App**          | https://numair-2003-python-h-icif.bolt.host                          | Play the web version of the game                 |
 | **Official Higher Lower** | https://www.higherlowergame.com/                                     | Play the original Higher Lower game online       |
 | **ASCII Art Source**      | https://ascii.co.uk/art                                              | Website used for searching and selecting game logos |
 
@@ -47,8 +47,9 @@ The goal is simple: keep guessing correctly which of two Instagram accounts has 
 5. If you guess incorrectly, the game ends and your final score is displayed.
 6. Try to obtain the highest score possible!
 
-> 📚 **Want to practice?**  
-> - Play the original game online: [Higher Lower Game](https://www.higherlowergame.com/)   
+> 📚 **Want more details or to practice?**  
+> - Play the original game online: [Higher Lower Game](https://www.higherlowergame.com/)  
+> - Classic Higher or Lower concept: [Wikipedia – Higher or Lower](https://en.wikipedia.org/wiki/Higher_or_Lower)  
 > - ASCII Art Source: [ascii.co.uk/art](https://ascii.co.uk/art)
 
 ## 🧠 Skills & Concepts Learned
@@ -127,21 +128,9 @@ Python-Higher-Lower-Game/
    - Type `A` or `B` to guess who has more followers
    - Keep guessing correctly to increase your score
 
-### 🌐 On Replit (Easiest for sharing / quick testing)
+### 🌐 Web Version (Bolt)
 
-**Best Method: Import from GitHub**
-
-1. Go to [https://replit.com](https://replit.com) and log in
-2. Click **+ Create Repl** → choose **Import from GitHub**
-3. Paste your repo URL:  
-   `https://github.com/numair-2003/Python-Higher-Lower-Game`
-4. Click **Import**
-5. Once the files appear, press the big green **Run** ▶️ button
-
-**Alternative (Manual)**:
-1. Create a new **Python** Repl
-2. Drag & drop `art.py`, `game_data.py` and `main.py` into the file explorer
-3. Click **Run**
+- **Play the live web app here**: [https://numair-2003-python-h-icif.bolt.host](https://numair-2003-python-h-icif.bolt.host)
 
 ## 📤 Pushing Your Project to GitHub
 
